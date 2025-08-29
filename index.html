@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Website</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about-us">About us</a></li>
+                <li><a href="#photos">Photos</a></li>
+                <li><a href="#contact-us">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <section id="home">
+            <div class="home-area">
+                <div class="home-title">
+                    <h1>Aston Martin</h1>
+                </div>
+                <div class="home-text">
+                    <p>We have an unstoppable quest for profound gratification. <br> A desire to capture the pure human emotion of the driving experience</p>
+                </div>
+                <div class="home-buttons">
+                    <button class="home-button" onclick="location.href='#photos'">Explore Different Models</button>
+                    <button class="home-button" onclick="location.href='#contact-us'">Book a Car</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-us">
+            <div class="about-area">
+                <div class="about-box about-top-left">
+                    <h2>Legacy of Excellence</h2>
+                    <p>Aston Martin's vision is to be the world's most desirable, ultra-luxury British brand, creating the most exquisitely addictive performance cars.</p>
+                </div>
+                <div class="about-box about-bottom-right">
+                    <h2>Innovation and Style</h2>
+                    <p>By combining the exceptional engineering capabilities of Aston Martin Advanced Operations and the bespoke commissioning service of Q by Aston Martin, we have a truly formidable team that can support the creation of truly special and bespoke products.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="photos">
+            <div class="photos-overlay">
+                <div class="photos-header">
+                    <h2>Explore Our Cars</h2>
+                    <p>Experience the perfect blend of power and luxury. Below are some of our top models.</p>
+                </div>
+
+                <div class="photos-gallery">
+                    <img src="images/aston1.jpg" alt="Aston Martin DB11">
+                    <img src="images/aston2.jpg" alt="Aston Martin DB12">
+                    <img src="images/aston3.jpg" alt="Aston Martin Valiant">
+                </div>
+
+                <div class="car-models">
+                    <div class="car-box">
+                        <h3><u>DB11</u></h3>
+                        <p>DB11 is the most powerful and efficient 'DB' production model in Aston Martin’s history. Available as a Coupe with the 5.2-liter twin-turbocharged V12 or the 4.0-liter twin-turbocharged V8 engine </p>
+                    </div>
+                    <div class="car-box">
+                        <h3><u>DB12</u></h3>
+                        <p>DB12. Redefining and reinventing what it means to be a tourer. An icon. Epitomising an all-round balance of pulsating dynamism, unmatched ride comfort and ultra-luxury refinement.</p>
+                    </div>
+                    <div class="car-box">
+                        <h3><u>Valiant</u></h3>
+                        <p>Road legal, but everything it knows is learnt from the track. A 5.2-litre, twin-turbocharged V12. With a manual transmission.Exposed gear linkages. Magnesium wheels. Carbon-fibre aero covers. Quad titanium exhaust. </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-us">
+            <div class="contact-container">
+                <h2>Contact Us</h2>
+                <form id="contactForm">
+                    <label for="name"><b>Name:</b></label>
+                    <input type="text" id="name" required>
+
+                    <label for="email"><b>Email:</b></label>
+                    <input type="text" id="email" required>
+
+                    <label for="phone"><b>Phone Number:</b></label>
+                    <input type="text" id="phone" required>
+
+                    <label for="institute"><b>Institute / Workplace:</b></label>
+                    <input type="text" id="institute" required>
+
+                    <label for="message"><b>Message:</b></label>
+                    <textarea id="message" rows="3" required></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
+                <div id="successmessage">
+                    Thank you! Your form was submitted. Our support will contact you within 24 hours.
+                </div>
+            </div>
+        </section>
+
+
+        <footer>
+            <p>Contact: aston@astonmartin.com | Phone Number: (866) 278-6661</p>
+        </footer>
+        <script src="main.js"></script>
+    </body>
+</html>
+
